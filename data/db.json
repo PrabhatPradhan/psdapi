@@ -1,0 +1,88 @@
+{
+  "categories": [
+    { "id": "cat-1", "name": "12X36",  "description": "12 inch x 36 inch PSD templates" },
+    { "id": "cat-2", "name": "18X12",  "description": "18 inch x 12 inch PSD templates" },
+    { "id": "cat-3", "name": "45X18",  "description": "45 inch x 18 inch PSD templates" },
+    { "id": "cat-4", "name": "16X36",  "description": "16 inch x 36 inch PSD templates" }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "title": "Wedding Card Design",
+      "description": "Elegant wedding invitation in 12X36. Fully editable PSD with smart objects.",
+      "price": 199,
+      "category_id": "cat-1",
+      "category_name": "12X36",
+      "in_stock": true,
+      "stock_count": 999,
+      "image_url": "",
+      "tags": ["wedding", "invitation"],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-2",
+      "title": "Birthday Banner PSD",
+      "description": "Colorful birthday banner in 12X36. Easy to customize.",
+      "price": 149,
+      "category_id": "cat-1",
+      "category_name": "12X36",
+      "in_stock": true,
+      "stock_count": 999,
+      "image_url": "",
+      "tags": ["birthday", "banner"],
+      "created_at": "2024-01-02T00:00:00Z"
+    },
+    {
+      "id": "prod-3",
+      "title": "Business Flex Banner",
+      "description": "Professional business flex in 12X36. Perfect for shops.",
+      "price": 249,
+      "category_id": "cat-1",
+      "category_name": "12X36",
+      "in_stock": false,
+      "stock_count": 0,
+      "image_url": "",
+      "tags": ["business", "flex"],
+      "created_at": "2024-01-03T00:00:00Z"
+    },
+    {
+      "id": "prod-4",
+      "title": "Festival Poster 18X12",
+      "description": "Vibrant festival poster in 18X12. Multi-layer PSD file.",
+      "price": 179,
+      "category_id": "cat-2",
+      "category_name": "18X12",
+      "in_stock": true,
+      "stock_count": 999,
+      "image_url": "",
+      "tags": ["festival", "poster"],
+      "created_at": "2024-01-04T00:00:00Z"
+    },
+    {
+      "id": "prod-5",
+      "title": "Hoarding Design 45X18",
+      "description": "Large hoarding template in 45X18. High resolution 300dpi.",
+      "price": 399,
+      "category_id": "cat-3",
+      "category_name": "45X18",
+      "in_stock": true,
+      "stock_count": 999,
+      "image_url": "",
+      "tags": ["hoarding", "outdoor"],
+      "created_at": "2024-01-05T00:00:00Z"
+    },
+    {
+      "id": "prod-6",
+      "title": "Standee Design 16X36",
+      "description": "Eye-catching standee in 16X36. Perfect for events.",
+      "price": 299,
+      "category_id": "cat-4",
+      "category_name": "16X36",
+      "in_stock": true,
+      "stock_count": 999,
+      "image_url": "",
+      "tags": ["standee", "event"],
+      "created_at": "2024-01-06T00:00:00Z"
+    }
+  ]
+}
